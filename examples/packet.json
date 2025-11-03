@@ -1,0 +1,10 @@
+{
+ "name": "test-packet",
+ "ver": "1.0.0",
+ "targets": [
+  "./test_data/archive_this1/*.txt",
+  {"path": "./test_data/archive_this2/*", "exclude": ["*.tmp"]}
+ ],
+ "packets": []
+}
+

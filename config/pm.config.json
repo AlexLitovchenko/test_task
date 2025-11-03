@@ -1,0 +1,8 @@
+{
+  "ssh-host": "example.com",
+  "ssh-port": "22",
+  "ssh-user": "root",
+  "remote-dir": "/tmp/packages",
+  "local-dir": "./packages"
+}
+

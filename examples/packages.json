@@ -1,0 +1,6 @@
+{
+ "packages": [
+  {"name": "test-packet", "ver": ">=1.0.0"}
+ ]
+}
+
